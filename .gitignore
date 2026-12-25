@@ -1,0 +1,25 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js build output
+/.next/
+/out/
+
+# Production & misc
+/build
+.DS_Store
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs & env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env*.local
+.vercel
+
+# Original source PDFs at root (CV for website is served from /public)
+/*.pdf

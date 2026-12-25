@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    background-color: #fcfaff;
+    color: #0f172a;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: rgba(147, 51, 234, 0.18);
+    color: #581c87;
+  }
+}
+
+/* Signature violet-magenta gradient text */
+.text-brand-gradient {
+  background: linear-gradient(110deg, #5b21b6 0%, #8b2fc9 48%, #c026d3 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-bottom: 0.08em;
+}
+
+.bg-brand-gradient {
+  background: linear-gradient(115deg, #6d28d9 0%, #9333ea 52%, #b91c9e 100%);
+}
+
+/* Ambient luminous mesh backdrop inspired by Shendy's portfolio PDF */
+.bg-hero-mesh {
+  background-color: #fcfaff;
+  background-image:
+    radial-gradient(at 14% 18%, rgba(216, 180, 254, 0.34) 0px, transparent 52%),
+    radial-gradient(at 86% 12%, rgba(245, 208, 254, 0.28) 0px, transparent 48%),
+    radial-gradient(at 78% 72%, rgba(224, 231, 255, 0.45) 0px, transparent 52%),
+    radial-gradient(at 18% 82%, rgba(252, 231, 243, 0.32) 0px, transparent 48%);
+}
+
+/* Subtle dot grid for engineering polish */
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(109, 40, 217, 0.11) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Smooth infinite marquee */
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-left 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle floating animation for ambient decorative blobs */
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) scale(1.03);
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 8s ease-in-out infinite;
+}
+
+/* Subtle glass card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(139, 92, 246, 0.12);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8f5ff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #a855f7, #c026d3);
+  border-radius: 999px;
+  border: 2px solid #f8f5ff;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #7c3aed, #a21caf);
+}
