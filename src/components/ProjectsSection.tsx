@@ -93,7 +93,7 @@ export default function ProjectsSection() {
                 key={category}
                 type="button"
                 onClick={() => setActiveCategory(category)}
-                className={`relative px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors cursor-pointer ${
+                className={`relative isolate px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors cursor-pointer ${
                   isActive
                     ? "text-white"
                     : "text-slate-600 bg-[#F8F5FF] border border-purple-100/80 hover:border-purple-300 hover:text-purple-700"
@@ -103,7 +103,7 @@ export default function ProjectsSection() {
                   <motion.span
                     layoutId="project-category-pill"
                     transition={{ type: "spring", stiffness: 380, damping: 30 }}
-                    className="absolute inset-0 rounded-full bg-brand-gradient shadow-md shadow-purple-600/25 -z-10"
+                    className="absolute inset-0 rounded-full bg-brand-gradient shadow-md shadow-purple-600/25 z-0"
                   />
                 )}
                 <span className="relative z-10 flex items-center gap-1.5">

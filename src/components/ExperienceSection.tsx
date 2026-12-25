@@ -117,28 +117,13 @@ export default function ExperienceSection() {
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 mb-5 border-b border-slate-100">
                     <div className="space-y-2">
                       {exp.logo ? (
-                        exp.logoSquare ? (
-                          <div className="flex items-center gap-3">
-                            <div className="w-12 h-12 rounded-xl overflow-hidden border border-purple-100 shadow-xs shrink-0 bg-white">
-                              <img
-                                src={exp.logo}
-                                alt={exp.company}
-                                className="w-full h-full object-cover"
-                              />
-                            </div>
-                            <span className="text-base font-extrabold text-slate-800">
-                              {exp.company}
-                            </span>
-                          </div>
-                        ) : (
-                          <div className="h-9 flex items-center">
-                            <img
-                              src={exp.logo}
-                              alt={exp.company}
-                              className="h-8 w-auto object-contain"
-                            />
-                          </div>
-                        )
+                        <div className="h-10 flex items-center">
+                          <img
+                            src={exp.logo}
+                            alt={exp.company}
+                            className={`${exp.logoSquare ? "h-10" : "h-8"} w-auto object-contain`}
+                          />
+                        </div>
                       ) : (
                         <span className="inline-flex items-center gap-2 text-sm font-bold text-purple-700">
                           <span className="w-2.5 h-2.5 rounded-full bg-fuchsia-500" />

@@ -112,7 +112,7 @@ export const PROFILE = {
     { name: "Postman", variant: "violet" as const },
   ],
   stats: [
-    { value: 10, suffix: "+", label: "Projects Delivered" },
+    { value: 8, suffix: "+", label: "Projects Delivered" },
     { value: 3.62, decimals: 2, suffix: "", label: "GPA at UNAIR" },
     { value: 4, suffix: "+", label: "Enterprise Systems" },
     { value: 3, suffix: "", label: "Industry Certifications" },
@@ -362,32 +362,6 @@ export const PROJECTS: Project[] = [
     accentColor: "#7C3AED",
   },
   {
-    id: "alumni-app",
-    title: "Alumni App API",
-    eyebrow: "BACKEND • ALUMNI MANAGEMENT",
-    tagline:
-      "Modular Go REST APIs for alumni profiles, career tracking, file uploads, and community events.",
-    period: "Aug 2025 – Oct 2025",
-    status: "Completed",
-    roles: ["Backend Developer"],
-    categories: ["Backend"],
-    image: "/images/project-alumni-app.jpg",
-    repoUrl: "https://github.com/shendytria/Alumni-App-MongoDB",
-    overview:
-      "Built a structured Go backend service powering alumni profile management, employment history tracking, certificate uploads, and community event features.",
-    development:
-      "Architected dual-database repositories (MongoDB & PostgreSQL) with clean middleware, bearer-token authentication, and automated Postman test collections.",
-    documentation:
-      "Documented all REST API endpoints using Swagger to accelerate frontend integration and team collaboration.",
-    contributions: [
-      "Developed REST APIs for user profiles, employment history, and file uploads",
-      "Built alumni data management and event endpoints with MongoDB & Go",
-      "Validated endpoint accuracy and payload schemas using Postman & Swagger",
-    ],
-    techStack: ["Go (Golang)", "MongoDB", "RESTful API", "Swagger", "Postman"],
-    accentColor: "#10B981",
-  },
-  {
     id: "resep-nusantara",
     title: "Resep Nusantara",
     eyebrow: "MOBILE • RECIPES",
@@ -412,30 +386,6 @@ export const PROJECTS: Project[] = [
     ],
     techStack: ["Flutter", "Dart", "Supabase"],
     accentColor: "#047857",
-  },
-  {
-    id: "sales-management-system",
-    title: "Sales Management System",
-    eyebrow: "WEB • SALES MANAGEMENT",
-    tagline:
-      "Web-based inventory, stock card (Kartu Stock Barang), procurement, and sales reporting system.",
-    period: "Nov 2024 – Dec 2024",
-    status: "Completed",
-    roles: ["Full-Stack Developer"],
-    categories: ["Full-Stack"],
-    image: "/images/project-sales-management.jpg",
-    repoUrl: "https://github.com/shendytria/Manajemen-Penjualan",
-    overview:
-      "Developed a web-based sales and inventory management platform using Laravel and MySQL to monitor stock inflows, outflows, vendors, procurement, and business reporting.",
-    development:
-      "Designed relational database operations for stock cards, role-based master data, procurement transactions, and dynamic report filtering to support business analysis.",
-    contributions: [
-      "Developed full-stack inventory and stock card tracking platform with Laravel & MySQL",
-      "Built master data modules for roles, users, units, products, and vendors",
-      "Implemented sales report generation and multi-criteria filtering for analysis",
-    ],
-    techStack: ["Laravel", "MySQL", "PHP"],
-    accentColor: "#334155",
   },
 ];
 

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Shendy Tria Amelyana — Software Engineer Portfolio",
     description:
-      "Explore 10+ web, backend, mobile, and enterprise applications built with Go, React/Next.js, Laravel, Flutter, and PostgreSQL.",
+      "Explore 8+ web, backend, mobile, and enterprise applications built with Go, React/Next.js, Laravel, Flutter, and PostgreSQL.",
     type: "website",
   },
 };

@@ -80,7 +80,7 @@ export default function Navbar() {
         </a>
 
         {/* Desktop Navigation — Centered */}
-        <nav className="hidden md:flex md:absolute md:left-1/2 md:-translate-x-1/2 items-center gap-1 bg-white/75 border border-purple-100/80 rounded-full px-1.5 py-1 shadow-xs">
+        <nav className="hidden md:flex md:absolute md:left-1/2 md:-translate-x-1/2 isolate items-center gap-1 bg-white/75 border border-purple-100/80 rounded-full px-1.5 py-1 shadow-xs">
           {NAV_ITEMS.map((item) => {
             const isActive = activeSection === item.id;
             return (
@@ -98,10 +98,10 @@ export default function Navbar() {
                   <motion.span
                     layoutId="nav-active-pill"
                     transition={{ type: "spring", stiffness: 380, damping: 32 }}
-                    className="absolute inset-0 rounded-full bg-purple-100/85 -z-10"
+                    className="absolute inset-0 rounded-full bg-purple-100/85 z-0"
                   />
                 )}
-                {item.label}
+                <span className="relative z-10">{item.label}</span>
               </a>
             );
           })}

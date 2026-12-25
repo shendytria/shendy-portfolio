@@ -59,9 +59,9 @@ const CODE_TABS = [
       {
         tokens: [
           { text: "  return ", cls: "text-purple-600 font-medium" },
-          { text: "c.JSON(", cls: "text-slate-700" },
+          { text: "c.Status(", cls: "text-slate-700" },
           { text: "200", cls: "text-amber-600 font-medium" },
-          { text: ", data)", cls: "text-slate-700" },
+          { text: ").JSON(data)", cls: "text-slate-700" },
         ],
       },
       {
@@ -348,7 +348,7 @@ export default function HeroSection() {
                     <span className="w-2.5 h-2.5 rounded-full bg-indigo-300" />
                   </div>
 
-                  <div className="flex items-center gap-1 bg-white/90 border border-purple-100 rounded-full p-0.5">
+                  <div className="flex isolate items-center gap-1 bg-white/90 border border-purple-100 rounded-full p-0.5">
                     {CODE_TABS.map((tab) => (
                       <button
                         key={tab.id}
@@ -364,10 +364,10 @@ export default function HeroSection() {
                           <motion.span
                             layoutId="hero-code-tab"
                             transition={{ type: "spring", stiffness: 400, damping: 30 }}
-                            className="absolute inset-0 rounded-full bg-purple-100/90 -z-10"
+                            className="absolute inset-0 rounded-full bg-purple-100/90 z-0"
                           />
                         )}
-                        {tab.filename}
+                        <span className="relative z-10">{tab.filename}</span>
                       </button>
                     ))}
                   </div>
@@ -445,7 +445,7 @@ export default function HeroSection() {
                   Featured Portfolio
                 </div>
                 <p className="text-lg sm:text-xl font-extrabold leading-tight tracking-tight">
-                  10+ web, API &amp; mobile projects
+                  8+ web, API &amp; mobile projects
                 </p>
               </motion.a>
             </motion.div>
