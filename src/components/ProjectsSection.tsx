@@ -126,21 +126,22 @@ export default function ProjectsSection() {
         {/* Responsive Project Grid */}
         <motion.div layout className="grid md:grid-cols-2 gap-7">
           <AnimatePresence mode="popLayout">
-            {filteredProjects.map((project) => (
+            {filteredProjects.map((project, index) => (
               <motion.article
                 layout
-                key={project.id}
-                initial={{ opacity: 0, y: 20, scale: 0.92 }}
+                key={`${activeCategory}-${project.id}`}
+                initial={{ opacity: 0, y: 36, scale: 0.92 }}
                 animate={{ opacity: 1, y: 0, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.92 }}
+                exit={{ opacity: 0, scale: 0.92, transition: { duration: 0.16 } }}
+                whileHover={{ y: -6 }}
                 transition={{
-                  layout: { type: "spring", stiffness: 320, damping: 28 },
-                  opacity: { duration: 0.25 },
-                  scale: { type: "spring", stiffness: 320, damping: 26 },
-                  y: { type: "spring", stiffness: 320, damping: 26 },
+                  layout: { type: "spring", stiffness: 280, damping: 20 },
+                  y: { type: "spring", stiffness: 280, damping: 17, mass: 0.85, delay: Math.min(index * 0.05, 0.22) },
+                  scale: { type: "spring", stiffness: 280, damping: 17, mass: 0.85, delay: Math.min(index * 0.05, 0.22) },
+                  opacity: { duration: 0.22, delay: Math.min(index * 0.04, 0.18) },
                 }}
                 onClick={() => setSelectedProject(project)}
-                className="group relative flex flex-col rounded-[26px] bg-white border border-purple-100/90 shadow-[0_10px_35px_-14px_rgba(109,40,217,0.1)] hover:shadow-[0_24px_60px_-16px_rgba(109,40,217,0.2)] hover:border-purple-300/80 hover:-translate-y-1.5 transition-all duration-300 overflow-hidden cursor-pointer"
+                className="group relative flex flex-col rounded-[26px] bg-white border border-purple-100/90 shadow-[0_10px_35px_-14px_rgba(109,40,217,0.1)] hover:shadow-[0_24px_60px_-16px_rgba(109,40,217,0.2)] hover:border-purple-300/80 transition-[box-shadow,border-color] duration-300 overflow-hidden cursor-pointer"
               >
                 {/* Screenshot Frame */}
                 <div
