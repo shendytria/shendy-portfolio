@@ -406,7 +406,7 @@ export const EXPERIENCES: ExperienceItem[] = [
       "Collaborated closely with development and security teams to validate security patches and system fixes resulting from penetration testing.",
       "Performed data validation, debugging, test-scenario design, and end-to-end testing on enterprise and BI tools to ensure system reliability.",
     ],
-    techStack: ["Go (Golang)", "React.js / Next.js", "PostgreSQL", "Security Validation", "URS"],
+    techStack: ["Go (Golang)", "React.js / Next.js", "PostgreSQL", "Security Validation"],
   },
   {
     id: "produktifkuy",
