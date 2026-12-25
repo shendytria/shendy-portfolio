@@ -262,7 +262,7 @@ export default function HeroSection() {
               className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl"
             >
               Software Engineer specializing in full-stack web applications,
-              scalable RESTful APIs, and reliable enterprise systems — turning
+              scalable RESTful APIs, and reliable enterprise systems turning
               complex business workflows into clean, maintainable digital
               products.
             </motion.p>
@@ -354,11 +354,10 @@ export default function HeroSection() {
                         key={tab.id}
                         type="button"
                         onClick={() => setActiveTab(tab.id)}
-                        className={`relative px-2.5 py-1 rounded-full text-[11px] font-mono font-medium transition-colors cursor-pointer ${
-                          activeTab === tab.id
+                        className={`relative px-2.5 py-1 rounded-full text-[11px] font-mono font-medium transition-colors cursor-pointer ${activeTab === tab.id
                             ? "text-purple-700"
                             : "text-slate-500 hover:text-slate-800"
-                        }`}
+                          }`}
                       >
                         {activeTab === tab.id && (
                           <motion.span
